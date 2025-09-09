@@ -1,0 +1,58 @@
+{
+  "name": "Swag Rabbits #3289",
+  "symbol": "YC",
+  "description": "Welcome to the captivating world of Swag Rabbits, an exclusive and thrilling NFT collection with unique cute rabbits!",
+  "seller_fee_basis_points": 0,
+  "image": "3289.png",
+  "external_url": "https://www.youtube.com/c/hashlipsnft",
+  "edition": 3289,
+  "attributes": [
+    {
+      "trait_type": "Backgrounds",
+      "value": "Cupcake"
+    },
+    {
+      "trait_type": "Base",
+      "value": "base"
+    },
+    {
+      "trait_type": "Cloths",
+      "value": "sport jacket"
+    },
+    {
+      "trait_type": "Ears",
+      "value": "potato chip"
+    },
+    {
+      "trait_type": "Mouths",
+      "value": "carrot"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "carrot eyes"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "cake"
+    },
+    {
+      "trait_type": "Epic Fail",
+      "value": "6711"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "3289.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "7fXNuer5sbZtaTEPhtJ5g5gNtuyRoKkvxdjEjEnPN4mC",
+        "share": 100
+      }
+    ]
+  }
+}
